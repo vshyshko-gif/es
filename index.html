@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Recompensa TikTok</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    padding: 20px;
+  }
+  .card {
+    background: #ffffff;
+    border: 2px solid #000000;
+    border-radius: 16px;
+    padding: 26px 24px;
+    max-width: 320px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+  }
+  .tiktok {
+    width: 52px;
+    height: 52px;
+    margin: 0 auto 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .tiktok svg { width: 100%; height: 100%; }
+  .title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+    line-height: 1.4;
+  }
+  .btn {
+    background: #e63946;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 11px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.2s ease, transform 0.1s ease;
+  }
+  .btn:hover { background: #d62836; }
+  .btn:active { transform: scale(0.98); }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="tiktok">
+      <svg viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+        <!-- Cyan offset -->
+        <path fill="#25F4EE" d="M108.3 89.4v-9.6c-3.3-.5-6.6-.8-10-.8-39.7 0-72 32.3-72 72 0 24.4 12.1 45.9 30.6 59-12-12.9-19.4-30.2-19.4-49.2 0-39.1 31.3-71 70.2-72 .2 0 .4.1.6.1v0z"/>
+        <path fill="#25F4EE" d="M110.1 174.8c17.7 0 32.2-14.1 32.9-31.7l.1-156.9h28.7c-.6-3.3-.9-6.7-.9-10.2h-39.3l-.1 156.9c-.6 17.5-15.1 31.6-32.9 31.6-5.5 0-10.7-1.4-15.3-3.8 6 8.4 15.8 13.9 26.8 14.1zm115.4-115.1V50.7c-10.9 0-21-3.2-29.5-8.8 7.5 8.6 17.6 14.9 29.5 17.8z"/>
+        <!-- Magenta/Red offset -->
+        <path fill="#FE2C55" d="M196 41.9c-8.4-9.6-13.5-22.2-13.5-36V2h-10.8c2.7 14.7 11.6 27.3 23.5 35.1l.8 4.8zM98.3 117c-18.1 0-32.9 14.8-32.9 32.9 0 12.6 7.2 23.6 17.7 29-3.9-5.4-6.3-12.1-6.3-19.3 0-18.1 14.8-32.9 32.9-32.9 3.4 0 6.6.6 9.7 1.5v-40.1c-3.3-.5-6.6-.8-10-.8-.6 0-1.2 0-1.7.1v30.7c-3-1-6.1-1.1-9.4-1.1z"/>
+        <path fill="#FE2C55" d="M225.5 59.7v30.4c-20.3 0-39.1-6.5-54.4-17.5v79.5c0 39.7-32.3 72-72 72-15.3 0-29.6-4.8-41.2-13 13.1 14.1 31.8 23 52.5 23 39.7 0 72-32.3 72-72V82.6c15.4 11 34.2 17.5 54.4 17.5V60.3c-3.9 0-7.6-.4-11.3-.6z"/>
+        <!-- Main black foreground -->
+        <path fill="#000000" d="M171.1 152.1V72.6c15.4 11 34.2 17.5 54.4 17.5V59.7c-11.9-2.9-22-9.2-29.5-17.8-11.9-7.8-20.8-20.4-23.4-35.1H143l-.1 156.9c-.6 17.5-15.1 31.6-32.9 31.6-11.1 0-20.8-5.7-26.7-14.1-10.6-5.4-17.7-16.4-17.7-29 0-18.1 14.8-32.9 32.9-32.9 3.4 0 6.6.6 9.7 1.5V89.5c-39 1-70.2 32.9-70.2 72 0 19 7.3 36.2 19.3 49.2 11.6 8.2 25.8 13 41.2 13 39.7 0 72-32.3 72-72z"/>
+      </svg>
+    </div>
+    <h1 class="title">¡Felicidades! Ya puedes reclamar tu recompensa por ver videos.</h1>
+    <button class="btn">Reclamar recompensa</button>
+  </div>
+</body>
+</html>
